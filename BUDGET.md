@@ -99,6 +99,25 @@ No borrowing. The project pays for itself in stages, and each stage only unlocks
 
 **What the no-loan path costs in total to first revenue: roughly $1,500–$3,500 out of pocket** — legal basics, platform fees, store accounts, and the first members' verification — spread across months, not one lump. The trade is time and patience instead of interest and payments.
 
+## If it's all out of pocket (founder-funded)
+
+Same stages — the difference is every dollar is the founder's until revenue starts. What actually leaves your pocket, and when:
+
+| When | What | Out of pocket |
+|---|---|---|
+| Now | Domain, waitlist, content | ~$50–$500 total |
+| Launch prep | Trademark filing + attorney (terms/privacy) | $2,000–$5,000, spread out |
+| MVP year | No-code platform, store accounts, hosting | ~$1,000–$1,500 for the year |
+| First members | Verification float (checks run before subscriptions settle) | ~$500–$1,000 rolling |
+| **Total to a live, earning app** | | **~$4,000–$8,000, spread over months** |
+| Later, optional | Custom build ($30k–$60k) | Only from a position of revenue — or saved deliberately, gate by gate |
+
+Rules for pocket-funding:
+1. **Run it through the LLC.** Every expense on the business account, every deposit in as an owner's contribution. Clean books protect you and make the business real on paper.
+2. **Essentials are untouchable.** Rent, car, insurance, and life come out first — the app gets what's left, on a set monthly amount, not whatever's in the account.
+3. **Gates, not leaps.** Each stage has to earn the next stage's money being spent. If the waitlist stalls, you stop at $500 in, not $50,000.
+4. A steady set-aside (for example $400–$600/mo) funds Stage 0–1 in a few months without touching a lender, a partner, or a presale.
+
 ## The discipline
 
 1. Never spend build money before the waitlist proves a city wants it.
