@@ -2,7 +2,7 @@
 
 **Fun. Urban. Safe.**
 
-Hook Up is a social nightlife app for meeting new people in your city. Not a swipe deck — a living feed of what's happening tonight and who's out.
+Hook Up is a social nightlife app for meeting new people in your city. Not a swipe deck — a living feed of what's happening tonight and who's out. And when you find your person, Hook Up helps you plan the date too: local things to do and the right spot to take them.
 
 ## The idea
 
@@ -11,6 +11,7 @@ Facebook's social graph meets the city's nightlife, minus the Tinder meat-market
 - **A feed, not a deck** — people post the move: "who's at this lounge," "karaoke night, pull up," "house party in the U-District." You meet people through plans and scenes, not by swiping faces.
 - **To go** — it's about right now, in your city, on the move. What's happening near me, who's out, where's the energy.
 - **Real profiles** — posts, interests, vibe, mutual friends. You see a person, not a photo card.
+- **Find your night** — a local guide built in: things to do tonight, first-date spots, hidden gems, by neighborhood, vibe, and budget. Meet someone, match the energy, and already know where you're taking them.
 
 ## The four pillars
 
@@ -28,19 +29,25 @@ Facebook's social graph meets the city's nightlife, minus the Tinder meat-market
 - **No exact location** — distance shown in ranges, never a live dot near your house.
 - **Adults only (18+)**, real moderation, fast reporting and blocking.
 
+## Date spots & local guide
+
+- **Curated local spots** — dinner, drinks, activities, and low-key gems, tagged by vibe (romantic, fun, chill) and budget.
+- **"Take them here"** — from a match or a plan, jump straight to a spot that fits.
+- **Tonight near you** — what's open, what's on, what's worth leaving the house for.
+
 ## How it makes money
 
 - **Premium tier** — see who's checked in near you, boost your plans, advanced filters.
-- **Promoted events and venues** — bars, lounges, and promoters pay to feature their nights.
+- **Promoted events, venues, and date spots** — bars, lounges, restaurants, and promoters pay to feature their nights.
 - **Event partnerships** — official parties and mixers run through the app.
 
 ## Status
 
-Concept stage — December 2026. Seattle first.
+Concept stage — December 2026. Seattle first. Clickable prototype built.
 
 ## Roadmap
 
-1. Concept plan (this document)
-2. Clickable prototype — feed, profiles, events, check-in flow
+1. Concept plan (this document) ✓
+2. Clickable prototype — feed, profiles, events, check-in flow ✓
 3. Small private test with real users in one city
 4. Build the real app based on what the test teaches us
