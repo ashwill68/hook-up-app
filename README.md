@@ -25,6 +25,7 @@ Facebook's social graph meets the city's nightlife, minus the Tinder meat-market
 - **Verified real people only** — identity verified through **ID.me** before anyone can message: government ID check proves every member is **18+**, and a **face recognition match** (selfie matched against the ID photo, with liveness) proves the person holding the phone is the person on the ID. Kills catfishing, bots, and fake ages. Using ID.me also means the biometric and privacy compliance is handled by a proven provider, not improvised.
 - **Buddy check-in** — set a meet time and place; a friend gets your live location, and if you don't check in by the set time, they're alerted.
 - **Consent up front** — both sides confirm what they're looking for before matching. No guessing, no ambushing.
+- **Background check** — after ID verification, members are screened for the offenses that matter for meeting strangers: violent crimes, sexual offenses, and stalking/harassment records. Members who clear it carry a **Background Checked** badge. The check is deliberately focused on safety — it is not a fishing expedition into old, minor, unrelated records.
 - **Health badges (optional)** — members can voluntarily show a recent verified test result.
 - **No exact location** — distance shown in ranges, never a live dot near your house.
 - **Adults only (18+)**, real moderation, fast reporting and blocking.
