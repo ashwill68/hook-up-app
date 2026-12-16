@@ -39,7 +39,7 @@ Facebook's social graph meets the city's nightlife, minus the Tinder meat-market
 
 **Free to join.** Anyone can make a profile, browse the feed, join plans, and explore date spots. That's how the local community grows.
 
-**Hook Up Plus (subscription)** — the upgrade for people who are actually out:
+**Hook Up Plus (subscription)** — the upgrade for people who are actually out. Priced to be an easy yes, not a luxury: **$9.99/month**, 3 months for $24.99, or a year for $79.99. Low per-user costs mean a few thousand local subscribers is real money:
 - Unlimited messages (free profiles get a daily limit)
 - See who's out near you, live
 - Boost your plans so more people see them
