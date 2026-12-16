@@ -22,7 +22,7 @@ Facebook's social graph meets the city's nightlife, minus the Tinder meat-market
 
 ## Safety is the brand
 
-- **Verified real people only** — photo + ID check before anyone can message. Kills catfishing and bots.
+- **Verified real people only** — identity verified through **ID.me** before anyone can message: government ID check proves every member is **18+**, and a **face recognition match** (selfie matched against the ID photo, with liveness) proves the person holding the phone is the person on the ID. Kills catfishing, bots, and fake ages. Using ID.me also means the biometric and privacy compliance is handled by a proven provider, not improvised.
 - **Buddy check-in** — set a meet time and place; a friend gets your live location, and if you don't check in by the set time, they're alerted.
 - **Consent up front** — both sides confirm what they're looking for before matching. No guessing, no ambushing.
 - **Health badges (optional)** — members can voluntarily show a recent verified test result.
@@ -60,6 +60,18 @@ Hook Up is built to be a national brand — but nightlife is local, so it launch
 - **Phase 4 — All 50 states.** Every state, metro by metro, until there's nowhere in the country you can open Hook Up and not find your night.
 
 National from day one where it counts: the name, the brand, the trademark, the app-store presence. Local where it counts: the people, the plans, the spots.
+
+## Launch & marketing (social-first)
+
+The app is social, so it launches on social:
+
+- **Waitlist before launch** — a landing page + invite list, so Seattle opens with a crowd already waiting, not an empty room.
+- **TikTok & Reels are the engine** — short nightlife content: "the move tonight," date-spot gems, safety features shown off. The city is the content.
+- **Local faces** — bartenders, promoters, DJs, and venue pages as launch ambassadors in each city. They already have the crowd; Hook Up gives them the platform.
+- **Venue partnerships** — official nights and mixers run through the app; the venue promotes it because it fills their room.
+- **Referral invites** — members bring members: invite friends, unlock Plus perks.
+- **City launch playbook** — every new city gets the same treatment: local ambassadors, launch events, and a feed that is already alive on day one. Nobody opens an empty app twice.
+- **The safety story is the headline** — ID.me-verified, 18+, face-matched members and buddy check-ins are what press and parents-of-the-internet love to share. It markets itself.
 
 ## Status
 
