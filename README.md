@@ -50,6 +50,17 @@ Facebook's social graph meets the city's nightlife, minus the Tinder meat-market
 - **Promoted events, venues, and date spots** — bars, lounges, restaurants, and promoters pay to feature their nights.
 - **Event partnerships** — official parties and mixers run through the app.
 
+## The goal: all 50 states
+
+Hook Up is built to be a national brand — but nightlife is local, so it launches city by city. An app like this lives or dies on density: a new member has to open it and see real people and real plans near them tonight. The rollout is a land grab, one city at a time, until the map is full.
+
+- **Phase 1 — Seattle (home base).** Prove it where we live. Get the feed busy and the safety reputation earned.
+- **Phase 2 — Pacific Northwest + West Coast.** Portland, Tacoma, Spokane, then down the coast: Bay Area, LA, San Diego, Phoenix, Las Vegas.
+- **Phase 3 — Top 25 metros.** Houston, Dallas, Atlanta, Chicago, Miami, NYC and the rest of the big nightlife cities.
+- **Phase 4 — All 50 states.** Every state, metro by metro, until there's nowhere in the country you can open Hook Up and not find your night.
+
+National from day one where it counts: the name, the brand, the trademark, the app-store presence. Local where it counts: the people, the plans, the spots.
+
 ## Status
 
 Concept stage — December 2026. Seattle first. Clickable prototype built.
@@ -60,3 +71,4 @@ Concept stage — December 2026. Seattle first. Clickable prototype built.
 2. Clickable prototype — feed, profiles, events, check-in flow ✓
 3. Small private test with real users in one city
 4. Build the real app based on what the test teaches us
+5. City-by-city rollout toward all 50 states
