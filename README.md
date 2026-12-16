@@ -37,7 +37,16 @@ Facebook's social graph meets the city's nightlife, minus the Tinder meat-market
 
 ## How it makes money
 
-- **Premium tier** — see who's checked in near you, boost your plans, advanced filters.
+**Free to join.** Anyone can make a profile, browse the feed, join plans, and explore date spots. That's how the local community grows.
+
+**Hook Up Plus (subscription)** — the upgrade for people who are actually out:
+- Unlimited messages (free profiles get a daily limit)
+- See who's out near you, live
+- Boost your plans so more people see them
+- Advanced filters — distance, vibe, scene
+- Priority spots at partner events
+
+**Plus, on the business side:**
 - **Promoted events, venues, and date spots** — bars, lounges, restaurants, and promoters pay to feature their nights.
 - **Event partnerships** — official parties and mixers run through the app.
 
