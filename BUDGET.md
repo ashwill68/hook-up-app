@@ -81,6 +81,24 @@ Design (UI/UX) is included in most quotes above; standalone design runs $5,000�
 - **Revenue replaces borrowing.** At 1,000 Plus members, subscriptions alone are ~$10,000/month — year two runs on the app's own money.
 - **Venue/promoter partners** carry part of launch marketing in every city.
 
+## The no-loan path (self-financed)
+
+No borrowing. The project pays for itself in stages, and each stage only unlocks when the one before it proves out.
+
+**Stage 0 — Audience first (~$0–$500).** Waitlist page live, social content running, city signups counted. Costs: domain and time. The list is the asset everything else borrows against — except no actual borrowing.
+
+**Stage 1 — No-code MVP (~$1,000–$3,000 for the year).** Build the first working app on a no-code/low-code platform (FlutterFlow/Adalo class, ~$50–$100/mo) instead of paying a developer $30k+. Same features, smaller scale. Add pay-as-you-go verification (~$5–$8/member) and the store fees. Seattle launches for real, members join, Plus subscriptions start coming in.
+
+**Stage 2 — Founding members (raises ~$10,000–$20,000, no debt).** Before or during the MVP launch, sell a limited run of Founding Member deals — e.g., 200 lifetime-Plus memberships at $99. Early believers fund the business; they get status and a price that never exists again. Clear terms and refund promise in writing.
+
+**Stage 3 — Venue money (B2B, before scale).** Launch-partner venues pay a featured-partner fee (or co-fund launch nights) because the app fills their rooms. Businesses paying businesses — no loan officer involved.
+
+**Stage 4 — The real build, bought with revenue.** Once Plus revenue + founding money + venue fees stack up, hire the developer and build the custom app properly — the Bootstrap build ($30k–$60k) paid out of the business, in stages, against milestones. By then the design, the audience, and the proof already exist, so the money buys execution, not experiments.
+
+**Optional accelerant — a technical co-founder.** Trading a slice of equity to a developer who builds for ownership instead of cash. Cheapest money there is, most expensive if you pick wrong. Only with a vesting schedule, in writing.
+
+**What the no-loan path costs in total to first revenue: roughly $1,500–$3,500 out of pocket** — legal basics, platform fees, store accounts, and the first members' verification — spread across months, not one lump. The trade is time and patience instead of interest and payments.
+
 ## The discipline
 
 1. Never spend build money before the waitlist proves a city wants it.
